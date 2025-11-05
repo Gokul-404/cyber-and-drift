@@ -1,0 +1,14 @@
+{
+  "TestModel": {
+    "last_check": "2025-11-03T06:28:53.414177",
+    "drift_detected": false,
+    "drift_score": 0.0,
+    "recommendation": "Model is stable. Continue monitoring."
+  },
+  "a1": {
+    "last_check": "2025-11-03T06:32:06.806726",
+    "drift_detected": true,
+    "drift_score": 0.778,
+    "recommendation": "Significant drift detected. Retrain model immediately."
+  }
+}

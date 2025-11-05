@@ -1,0 +1,42 @@
+{
+  "TestModel": [
+    {
+      "model_name": "TestModel",
+      "drift_detected": false,
+      "drift_score": 0.0,
+      "drifted_features": 0,
+      "drift_feature_names": [],
+      "threshold": 0.3,
+      "total_features": 4,
+      "method": "evidently_ai_ks_test",
+      "reference_size": 10,
+      "current_size": 10,
+      "recommendation": "Model is stable. Continue monitoring.",
+      "timestamp": "2025-11-03T06:28:53.414177"
+    }
+  ],
+  "a1": [
+    {
+      "model_name": "a1",
+      "drift_detected": true,
+      "drift_score": 0.778,
+      "drifted_features": 7,
+      "drift_feature_names": [
+        "PM10",
+        "O3",
+        "PM2.5",
+        "CO",
+        "SO2",
+        "NO2",
+        "AQI"
+      ],
+      "threshold": 0.3,
+      "total_features": 9,
+      "method": "evidently_ai_ks_test",
+      "reference_size": 52560,
+      "current_size": 52704,
+      "recommendation": "Significant drift detected. Retrain model immediately.",
+      "timestamp": "2025-11-03T06:32:06.806726"
+    }
+  ]
+}
